@@ -4,7 +4,7 @@ Stratum is a Discord bot that allows a user to interact with the GitHub API by m
 
 ## Features
 
-### Simple commands for information requests
+**Simple commands for information requests**
 
 Stratum allows you to make a request to a unique object using special arguments, the commands fall into this category:
 
@@ -17,14 +17,14 @@ Stratum allows you to make a request to a unique object using special arguments,
 * org@info
 * pull@request
 
-### Advanced commands for information requests
+**Advanced commands for information requests**
 
 Stratum allows you to make a request to a unique array of objects using special arguments, the commands fall into this category:
 
 * branch@array
 * release@array
 
-### Advanced search commands
+**Advanced search commands**
 
 Stratum allows you to make a search request using advanced special arguments, the commands fall into this category:
 

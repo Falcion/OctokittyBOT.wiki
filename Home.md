@@ -24,3 +24,7 @@ In the code, the advanced syntax is represented by a string supporting an empty 
 During the final processing of the input data and when they have all successfully passed all the necessary checks: the bot creates the necessary request, either informational or search. When creating a request, it takes all the arguments from the method, no matter if they have the values ​​of the standard constructor or are assigned by the user, Octokit.net allows you to skip such properties using special variable values.
 
 ## Navigation on Wiki
+
+*   [Home](https://github.com/Falcion/Stratum/wiki)
+*   [Commands](https://github.com/Falcion/Stratum/wiki/Commands)
+*   [FAQ](https://github.com/Falcion/Stratum/wiki/FAQ)

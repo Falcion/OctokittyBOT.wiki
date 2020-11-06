@@ -2,9 +2,9 @@
 
 This project is a Discord bot that accepts special commands and makes requests to the GitHub API of some types, such as information and search. It implies knowledge of the base of Git itself for an easier understanding of the work of the bot itself, because some commands have an extremely large syntax.
 
-The bot's work is divided into several stages: processing a message and receiving command arguments, processing them in the case of advanced syntax, initializing a request and returning data or an array of the same data.
-
 ## Processing
+
+The bot's work is divided into several stages: processing a message and receiving command arguments, processing them in the case of advanced syntax, initializing a request and returning data or an array of the same data.
 
 ### Processing the message.
 

@@ -1,4 +1,4 @@
-# Welcome to the Stratum wiki!
+## Welcome to the Stratum wiki!
 
 This project is a Discord bot that accepts special commands and makes requests to the GitHub API of some types, such as information and search. It implies knowledge of the base of Git itself for an easier understanding of the work of the bot itself, because some commands have an extremely large syntax.
 

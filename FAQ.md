@@ -1,5 +1,3 @@
-## FAQ
-
 ### 1. Where can I download the bot, or its source code?
 
 Instructions for installing the source code, or a compiled application for launching the bot, are located on the main page of the repository. You can follow the link to see: [bot installation instructions](https://github.com/Falcion/Stratum#installing-stratum).

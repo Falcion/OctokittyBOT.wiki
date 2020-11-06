@@ -1,5 +1,3 @@
-## Intro
-
 Below are the groups of commands, for more information on which you can find in separate articles. There are 3 groups in total, they are presented in the form: simple informational, advanced informational, and also advanced search.
 
 ### Simple Command Information Group

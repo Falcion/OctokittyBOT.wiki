@@ -8,7 +8,7 @@ In addition, some processes or departments of the bot, such as command modules, 
 
 The bot core is responsible for several primary tasks, including initializing the application, reading commands and messages.
 
-** Application initialization**
+**Application initialization**
 
 The core launches all secondary methods, starts loading the configuration, or stops the application if it is missing, calls and disables the debugger if necessary, connects the logger to the system. The kernel also runs Discord API support.
 

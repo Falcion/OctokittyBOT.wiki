@@ -6,3 +6,5 @@
     * [Debugger](https://github.com/Falcion/Stratum/wiki/Bot-Structure#debugger)
     * [Configurator](https://github.com/Falcion/Stratum/wiki/Bot-Structure#configurator)
     * [Logger](https://github.com/Falcion/Stratum/wiki/Bot-Structure#logger)
+
+* [Launching](https://github.com/Falcion/Stratum/wiki/Launching)

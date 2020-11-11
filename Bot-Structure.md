@@ -1,5 +1,3 @@
-## Introduction
-
 Below is the internal structure and work of the bot from the inside.
 
 In addition, some processes or departments of the bot, such as command modules, are not described in this block. in their inventory are not needed.

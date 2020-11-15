@@ -6,9 +6,9 @@ These commands use the simplest syntax, which is not mentioned in this documenta
 
 Square brackets denote a required parameter, parentheses - an omitted or "free" parameter.
 
-### Information Commands
+## Information Commands
 
-* `repos@info`
+### `repos@info`
 
 **Default View:** `repos@info [repos owner] [repos name]`.
 

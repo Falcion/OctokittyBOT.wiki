@@ -6,7 +6,6 @@
 **Commands**
 
 * [Information Commands](https://github.com/Falcion/Stratum/wiki/Information-Commands)
-
     * [`repos@info`](https://github.com/Falcion/Stratum/wiki/Information-Commands#reposinfo)
     * [`branch@info`](https://github.com/Falcion/Stratum/wiki/Information-Commands#branchinfo)
     * [`release@info`](https://github.com/Falcion/Stratum/wiki/Information-Commands#releaseinfo)

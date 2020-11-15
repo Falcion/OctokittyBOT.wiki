@@ -5,7 +5,7 @@
 
 **Commands**
 
-* [`Information Commands`](https://github.com/Falcion/Stratum/wiki/Information-Commands)
+* [Information Commands](https://github.com/Falcion/Stratum/wiki/Information-Commands)
 * [List Commands](https://github.com/Falcion/Stratum/wiki/List-Commands)
 * [Search Commands](https://github.com/Falcion/Stratum/wiki/Search-Commands)
 

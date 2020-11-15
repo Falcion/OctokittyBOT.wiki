@@ -18,8 +18,8 @@
 
 * [List Commands](https://github.com/Falcion/Stratum/wiki/List-Commands)
 
-    * [`release@array`](https://github.com/Falcion/Stratum/wiki/List-Commands#releasearray)
     * [`branch@array`](https://github.com/Falcion/Stratum/wiki/List-Commands#brancharray)
+    * [`release@array`](https://github.com/Falcion/Stratum/wiki/List-Commands#releasearray)
 
 * [Search Commands](https://github.com/Falcion/Stratum/wiki/Search-Commands)
 

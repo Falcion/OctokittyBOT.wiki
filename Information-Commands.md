@@ -22,7 +22,7 @@ Square brackets denote a required parameter, parentheses - an omitted or "free" 
 
 2. The parameter under the name `[repos name]` specifies the full name of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
 
-* `branch@info`
+### `branch@info`
 
 **Default View:** `branch@info [repos owner] [repos name] [branch name]`.
 
@@ -38,7 +38,7 @@ Square brackets denote a required parameter, parentheses - an omitted or "free" 
 
 3. The parameter under the name `[branch name]` specifies the full name of the repository's branch. This argument does not contain spaces or other characters prohibited by GitHub.
 
-* `release@info`
+### `release@info`
 
 **Default View:** `release@info [repos owner] [repos name] [release tag]`.
 
@@ -54,7 +54,7 @@ Square brackets denote a required parameter, parentheses - an omitted or "free" 
 
 3. The parameter under the name `[release tag]` specifies the tag of the repository's release. This argument does not contain spaces or other characters prohibited by GitHub.
 
-* `issue@info`
+### `issue@info`
 
 **Default View:** `issue@info [repos owner] [repos name] [issue number]`.
 
@@ -70,7 +70,7 @@ Square brackets denote a required parameter, parentheses - an omitted or "free" 
 
 3. The parameter under the name `[issue number]` specifies the number of the repository's issue. This argument does not contain spaces or other characters prohibited by GitHub.
 
-* `commit@info`
+### `commit@info`
 
 **Default View:** `commit@info [repos owner] [repos name] [commit ref]`.
 
@@ -86,7 +86,7 @@ Square brackets denote a required parameter, parentheses - an omitted or "free" 
 
 3. The parameter under the name `[commit ref]` specifies the SHA-code (or reference) of the repository's commit. This argument does not contain spaces or other characters prohibited by GitHub.
 
-* `user@info`
+### `user@info`
 
 **Default View:** `user@info [login]`.
 
@@ -98,7 +98,7 @@ Square brackets denote a required parameter, parentheses - an omitted or "free" 
 
 1. The parameter under the name `[login]` specifies the login of the GitHub user. This argument does not contain spaces or other characters prohibited by GitHub.
 
-* `org@info`
+### `org@info`
 
 **Default View:** `org@info [login]`.
 
@@ -110,7 +110,7 @@ Square brackets denote a required parameter, parentheses - an omitted or "free" 
 
 1. The parameter under the name `[login]` specifies the login of the GitHub organization. This argument does not contain spaces or other characters prohibited by GitHub.
 
-* `pull@request`
+### `pull@request`
 
 **Default View:** `pull@request [repos owner] [repos name] [pull request number]`.
 

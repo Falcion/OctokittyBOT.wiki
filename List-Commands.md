@@ -8,6 +8,8 @@ Square brackets denote a required parameter, parentheses - an omitted or "free" 
 
 ## List Commands
 
+In information-massive commands, support for the functionality of pages appears. They execute the simplest functionality of interacting with the API, although they make up a massive request that returns lists of objects, for example: releases of the repository, or its branches.
+
 ### `branch@array`
 
 **Default View:** `branch@array [repos owner] [repos name] (page number)`.

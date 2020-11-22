@@ -6,3 +6,4 @@
 **Commands**
 
 * [Introduction](https://github.com/Falcion/Stagnum/wiki/Commands)
+* [Information Commands](https://github.com/Falcion/Stagnum/wiki/Information-Commands)

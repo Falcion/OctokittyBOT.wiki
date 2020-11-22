@@ -6,9 +6,57 @@ Informational commands do not differ in heavy typing of arguments and are easy t
 
 ### Command: `repos@find`
 
-* This command displays the basic information about the repository, which was found by the given arguments.
+This command displays the basic information about the repository, which was found by the given arguments.
 
-**Usage of command:** **`repos@find [repository owner] [repository name]`**.
+**Using the command:** **`repos@find [repository owner] [repository name]`**.
+
+**Argument Information:**
+
+1. **The owner of the repository.**
+
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
+
+2. **The name of the repository.**
+
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
+
+### Command: `repos@find`
+
+This command displays the basic information about the repository, which was found by the given arguments.
+
+**Using the command:** **`repos@find [repository owner] [repository name]`**.
+
+**Argument Information:**
+
+1. **The owner of the repository.**
+
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
+
+2. **The name of the repository.**
+
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
+
+### Command: `repos@find`
+
+This command displays the basic information about the repository, which was found by the given arguments.
+
+**Using the command:** **`repos@find [repository owner] [repository name]`**.
+
+**Argument Information:**
+
+1. **The owner of the repository.**
+
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
+
+2. **The name of the repository.**
+
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
+
+### Command: `repos@find`
+
+This command displays the basic information about the repository, which was found by the given arguments.
+
+**Using the command:** **`repos@find [repository owner] [repository name]`**.
 
 **Argument Information:**
 

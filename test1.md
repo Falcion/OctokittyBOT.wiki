@@ -4,15 +4,18 @@ Command arguments are divided into three types: mandatory arguments, which are e
 
 Informational commands do not differ in heavy typing of arguments and are easy to enter data. They execute the simplest functionality of interacting with the API of the GitHub service, i.e., work with its simplest elements, for example: getting information about a repository, user, commit or pull request.
 
-### Command: `repos@info`
+### Command: `repos@find`.
 
-**Usage:** **``repos@find [repository owner] [repository name]``**.
+This command displays the basic information about the repository, which was found by the given arguments.
 
-**Arguments:**
-1. Repository Owner:
+**Using the command:** **`repos@find [repository owner] [repository name]`**
 
-Login of repository's owner. Doesn't contain spaces or chars that prohibited by GitHub.
+**Argument Information:**
 
-2. Repository Name: 
+1. **The owner of the repository.**
 
-Name of repository. Doesn't contain spaces or chars that prohibited by GitHub.
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
+
+2. **The name of the repository.**
+
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.

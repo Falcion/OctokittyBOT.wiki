@@ -1,127 +1,126 @@
-**Below is information about information commands, their parameters, and the like.**
-
-Information commands create the simplest queries and are also the simplest element of the Stratum bot.
-
-These commands use the simplest syntax, which is not mentioned in this documentation, because it is described directly with the command.
-
-Square brackets denote a required parameter, parentheses - an omitted or "free" parameter.
+Command arguments are divided into three types: mandatory arguments, which are enclosed in square brackets `[]`, optional arguments, which are enclosed in parentheses `()`.
 
 ## Information Commands
 
-### `repos@info`
+Informational commands do not differ in heavy typing of arguments and are easy to enter data. They execute the simplest functionality of interacting with the API of the GitHub service, i.e., work with its simplest elements, for example: getting information about a repository, user, commit or pull request.
 
-**Default View:** `repos@info [repos owner] [repos name]`.
+### Command: `repos@info`
 
-**Task:** Getting basic information about a given repository.
+This command displays the basic information about the repository, which was found by the given arguments.
 
-**Available syntax:** repository's owner, repository's name.
+**Using the command:** **`repos@info [repository owner] [repository name]`**.
 
-**Arguments:**
+**Argument Information:**
 
-1. The parameter under the name `[repos owner]` specifies the login of the owner (founder) of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+1. **The owner of the repository.**
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
 
-2. The parameter under the name `[repos name]` specifies the full name of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+2. **The name of the repository.**
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
 
-### `branch@info`
+### Command: `branch@info`
 
-**Default View:** `branch@info [repos owner] [repos name] [branch name]`.
+This command displays the basic information about the repository's branch, which was found by the given arguments.
 
-**Task:** Getting basic information about a given branch from specified repository.
+**Using the command:** **`branch@info [repository owner] [repository name] [branch name]`**.
 
-**Available syntax:** repository's owner, repository's name, branch's name.
+**Argument Information:**
 
-**Arguments:**
+1. **The owner of the repository.**
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
 
-1. The parameter under the name `[repos owner]` specifies the login of the owner (founder) of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+2. **The name of the repository.**
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
 
-2. The parameter under the name `[repos name]` specifies the full name of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+3. **The name of the repository's branch.**
+In this argument, you must specify the name of repository's branch. This parameter must not contain spaces or characters prohibited by GitHub.
 
-3. The parameter under the name `[branch name]` specifies the full name of the repository's branch. This argument does not contain spaces or other characters prohibited by GitHub.
+### Command: `release@info`
 
-### `release@info`
+This command displays the basic information about the repository's release, which was found by the given arguments.
 
-**Default View:** `release@info [repos owner] [repos name] [release tag]`.
+**Using the command:** **`release@info [repository owner] [repository name] [release tag]`**.
 
-**Task:** Getting basic information about a given release from specified repository.
+**Argument Information:**
 
-**Available syntax:** repository's owner, repository's name, release's tagname.
+1. **The owner of the repository.**
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
 
-**Arguments:**
+2. **The name of the repository.**
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
 
-1. The parameter under the name `[repos owner]` specifies the login of the owner (founder) of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+3. **The tag of the repository's release.**
+In this argument, you must specify the tag of repository's release. This parameter must not contain spaces or characters prohibited by GitHub.
 
-2. The parameter under the name `[repos name]` specifies the full name of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+### Command: `issue@info`
 
-3. The parameter under the name `[release tag]` specifies the tag of the repository's release. This argument does not contain spaces or other characters prohibited by GitHub.
+This command displays the basic information about the repository's issue, which was found by the given arguments.
 
-### `issue@info`
+**Using the command:** **`issue@info [repository owner] [repository name] [issue number]`**.
 
-**Default View:** `issue@info [repos owner] [repos name] [issue number]`.
+**Argument Information:**
 
-**Task:** Getting basic information about a given issue from specified repository.
+1. **The owner of the repository.**
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
 
-**Available syntax:** repository's owner, repository's name, issue's number.
+2. **The name of the repository.**
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
 
-**Arguments:**
+3. **The number of the repository's issue.**
+In this argument, you must specify the number of repository's issue. This parameter must be in an integer type.
 
-1. The parameter under the name `[repos owner]` specifies the login of the owner (founder) of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+### Command: `commit@info`
 
-2. The parameter under the name `[repos name]` specifies the full name of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+This command displays the basic information about the repository's commit, which was found by the given arguments.
 
-3. The parameter under the name `[issue number]` specifies the number of the repository's issue. This argument does not contain spaces or other characters prohibited by GitHub.
+**Using the command:** **`commit@info [repository owner] [repository name] [commit ref]`**.
 
-### `commit@info`
+**Argument Information:**
 
-**Default View:** `commit@info [repos owner] [repos name] [commit ref]`.
+1. **The owner of the repository.**
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
 
-**Task:** Getting basic information about a given commit from specified repository.
+2. **The name of the repository.**
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
 
-**Available syntax:** repository's owner, repository's name, repository's owner, repository's name, commit's SHA (reference).
+3. **The reference of the repository's commit.**
+In this argument, you must specify the reference (SHA) of repository's commit. This parameter must not contain spaces or characters prohibited by GitHub.
 
-**Arguments:**
+### Command: `user@info`
 
-1. The parameter under the name `[repos owner]` specifies the login of the owner (founder) of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+This command displays the basic information about the user, which was found by the given login.
 
-2. The parameter under the name `[repos name]` specifies the full name of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
+**Using the command:** **`user@info [user login]`**.
 
-3. The parameter under the name `[commit ref]` specifies the SHA-code (or reference) of the repository's commit. This argument does not contain spaces or other characters prohibited by GitHub.
+**Argument Information:**
 
-### `user@info`
+1. **The login of user.**
+In this argument, you must specify the login of the user. This parameter must not contain spaces or characters prohibited by GitHub.
 
-**Default View:** `user@info [login]`.
+### Command: `org@info`
 
-**Task:** Getting basic information about a given user.
+This command displays the basic information about the organization, which was found by the given login.
 
-**Available syntax:** user's login.
+**Using the command:** **`org@info [org login]`**.
 
-**Arguments:**
+**Argument Information:**
 
-1. The parameter under the name `[login]` specifies the login of the GitHub user. This argument does not contain spaces or other characters prohibited by GitHub.
+1. **The login of user.**
+In this argument, you must specify the login of the organization. This parameter must not contain spaces or characters prohibited by GitHub.
 
-### `org@info`
+### Command: `pull@request`
 
-**Default View:** `org@info [login]`.
+This command displays the basic information about the repository's commit, which was found by the given arguments.
 
-**Task:** Getting basic information about a given organization.
+**Using the command:** **`pull@request [repository owner] [repository name] [issue number]`**.
 
-**Available syntax:** organization's login.
+**Argument Information:**
 
-**Arguments:**
+1. **The owner of the repository.**
+In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
 
-1. The parameter under the name `[login]` specifies the login of the GitHub organization. This argument does not contain spaces or other characters prohibited by GitHub.
+2. **The name of the repository.**
+In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
 
-### `pull@request`
-
-**Default View:** `pull@request [repos owner] [repos name] [pull request number]`.
-
-**Task:** Getting basic information about a given pull request.
-
-**Available syntax:** repository's owner, repository's name, pull request's number.
-
-**Arguments:**
-
-1. The parameter under the name `[repos owner]` specifies the login of the owner (founder) of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
-
-2. The parameter under the name `[repos name]` specifies the full name of the required repository. This argument does not contain spaces or other characters prohibited by GitHub.
-
-3. The parameter under the name `[pull request number]` specifies the number of the repository's pull request. This argument does not contain spaces or other characters prohibited by GitHub.
+3. **The number of the repository's issue.**
+In this argument, you must specify the number of repository's issue. This parameter must be in an integer type.

@@ -1,4 +1,4 @@
-Command arguments are divided into three types: mandatory arguments, which are enclosed in square brackets `[]`, optional arguments, which are enclosed in parentheses `()`, and array arguments that can contain a different set of arguments, they are enclosed by `<>` symbols.
+Command arguments are divided into three types: mandatory arguments, which are enclosed in square brackets `[]` and array arguments that can contain a different set of arguments, they are enclosed by `<>` symbols.
 
 ## Search Commands
 
@@ -8,7 +8,7 @@ Search and filter commands are distinguished by their support for the syntax of 
 
 This command displays the list of repository's issues, which were found by the given arguments and filters. This command supports page system of embeds.
 
-**Using the command:** **`release@array [repository owner] [repository name] [page number] [filters syntax]`**.
+**Using the command:** **`release@array [repository owner] [repository name] [page number] <filters syntax>`**.
 
 **Argument Information:**
 
@@ -27,7 +27,7 @@ In this argument, you must specify the number of list's page. This parameter is 
 
 This command displays the list of repository's commits, which were found by the given arguments and filters. This command supports page system of embeds.
 
-**Using the command:** **`commit@array [repository owner] [repository name] [page number] [filters syntax]`**.
+**Using the command:** **`commit@array [repository owner] [repository name] [page number] <filters syntax>`**.
 
 **Argument Information:**
 
@@ -46,7 +46,7 @@ In this argument, you must specify the number of list's page. This parameter is 
 
 This command displays the list of users, which were found by the given filters. This command supports page system of embeds.
 
-**Using the command:** **`user@find [page number] [filters syntax]`**.
+**Using the command:** **`user@find [page number] <filters syntax>`**.
 
 **Argument Information:**
 
@@ -59,7 +59,7 @@ In this argument, you must specify the number of list's page. This parameter is 
 
 This command displays the list of repositories, which were found by the given filters. This command supports page system of embeds.
 
-**Using the command:** **`repos@find [page number] [filters syntax]`**.
+**Using the command:** **`repos@find [page number] <filters syntax>`**.
 
 **Argument Information:**
 
@@ -72,7 +72,7 @@ In this argument, you must specify the number of list's page. This parameter is 
 
 This command displays the list of codes or files, which were found by the given filters. This command supports page system of embeds.
 
-**Using the command:** **`code@find [page number] [filters syntax]`**.
+**Using the command:** **`code@find [page number] <filters syntax>`**.
 
 **Argument Information:**
 

@@ -9,3 +9,7 @@
 * [Information Commands](https://github.com/Falcion/Stagnum/wiki/Information-Commands)
 * [Massive Commands](https://github.com/Falcion/Stagnum/wiki/Massive-Commands)
 * [Search Commands](https://github.com/Falcion/Stagnum/wiki/Search-Commands)
+
+**Syntax**
+
+* [Introduction](https://github.com/Falcion/Stagnum/wiki/Syntax)

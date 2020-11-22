@@ -8,7 +8,7 @@ Informational commands do not differ in heavy typing of arguments and are easy t
 
 This command displays the basic information about the repository, which was found by the given arguments.
 
-**Usage of command:** **`repos@find [repository owner] [repository name]`**
+**Usage of command:** **`repos@find [repository owner] [repository name]`**.
 
 **Argument Information:**
 

@@ -13,11 +13,9 @@ This command displays the basic information about the repository, which was foun
 **Argument Information:**
 
 1. **The owner of the repository.**
-
 In this argument, you must specify the username of the repository owner. This parameter must not contain spaces or characters prohibited by GitHub.
 
 2. **The name of the repository.**
-
 In this argument, you must specify the full name of the repository. This parameter must not contain spaces or characters prohibited by GitHub.
 
 ### Command: `repos@find`

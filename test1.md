@@ -9,5 +9,10 @@ Informational commands do not differ in heavy typing of arguments and are easy t
 **Usage:** **``repos@find [repository owner] [repository name]``**.
 
 **Arguments:**
-1. Repository Owner: login of repository's owner. Doesn't contain spaces or chars that prohibited by GitHub.
-2. Repository Name: name of repository. Doesn't contain spaces or chars that prohibited by GitHub.
+1. Repository Owner:
+
+Login of repository's owner. Doesn't contain spaces or chars that prohibited by GitHub.
+
+2. Repository Name: 
+
+Name of repository. Doesn't contain spaces or chars that prohibited by GitHub.

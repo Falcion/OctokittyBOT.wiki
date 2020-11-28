@@ -1,4 +1,4 @@
-**General**
+**Introduction**
 
 * [Home](https://github.com/Falcion/Stagnum/wiki)
 * [Getting Started](https://github.com/Falcion/Stagnum/wiki/Getting-Started)
@@ -6,10 +6,17 @@
 **Commands**
 
 * [Introduction](https://github.com/Falcion/Stagnum/wiki/Commands)
-* [Information Commands](https://github.com/Falcion/Stagnum/wiki/Information-Commands)
-* [Massive Commands](https://github.com/Falcion/Stagnum/wiki/Massive-Commands)
+* [Info Commands](https://github.com/Falcion/Stagnum/wiki/Information-Commands)
+* [Array Commands]((https://github.com/Falcion/Stagnum/wiki/Array-Commands)
 * [Search Commands](https://github.com/Falcion/Stagnum/wiki/Search-Commands)
 
-**Syntax**
+**Filters**
 
-* [Introduction](https://github.com/Falcion/Stagnum/wiki/Syntax)
+* [Introduction](https://github.com/Falcion/Stagnum/wiki/Filters)
+* [String Filter](https://github.com/Falcion/Stagnum/wiki)
+* [Boolean Filter](https://github.com/Falcion/Stagnum/wiki)
+
+**Other**
+
+* [Contributing]()
+* [Vulnerabilities]()

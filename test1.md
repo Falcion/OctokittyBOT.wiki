@@ -1,54 +1,14 @@
-This group of commands uses one type of arguments: mandatory ones, which are enclosed in square brackets (`[]`) in the documentation.
+This group of commands uses two type of arguments: mandatory, which are enclosed in square brackets (`[]`).
 
 ### Introduction
 
-Information commands do not differ in heavy data entry or format. These commands perform the functionality of information requests, which is why they are the simplest ones inside the bot. They look for information about such API objects as: repository, service user, commit, etc.
-
-### Object: [Repository](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/github-glossary#repository)
-
-This command displays detailed information about the specified repository, and displays the avatar of its owner. and also shows a hyperlink to the GitHub service.
-
-**Using:** `repos@info [repos owner] [repos name]`
-
-**Arguments:**
-
-**1.** **Repository owner.** This argument contains the username of the repository owner, which is why it does not contain spaces or other extraneous characters.
-
-**2.** **Repository name.** This argument contains the full name of the repository, which is why it does not contain spaces or other extraneous characters.
-
-### Object: [Branch](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/github-glossary#branch)
-
-This command displays all information about the repository branch.
-
-**Using:** `branch@info [repos owner] [repos name] [branch name]`
-
-**Arguments:**
-
-**1.** **Repository owner.** This argument contains the username of the repository owner, which is why it does not contain spaces or other extraneous characters.
-
-**2.** **Repository name.** This argument contains the full name of the repository, which is why it does not contain spaces or other extraneous characters.
-
-**3.** **Branch name.** This argument contains name of the repository branch, which is why it does not contain spaces or other extraneous characters.
-
-### Object: [Release](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/github-glossary#release)
-
-This command displays all information about the repository release.
-
-**Using:** `release@info [repos owner] [repos name] [release tag]`
-
-**Arguments:**
-
-**1.** **Repository owner.** This argument contains the username of the repository owner, which is why it does not contain spaces or other extraneous characters.
-
-**2.** **Repository name.** This argument contains the full name of the repository, which is why it does not contain spaces or other extraneous characters.
-
-**3.** **Release tag.** This argument contains tagname of the release, which is why it does not contain spaces or other extraneous characters.
+Search commands support a filter system, which makes them difficult to use. They include some of the array commands due to the fact that some of them use filters to highlight API objects. These commands also support a paging system, for the same reason as array commands.
 
 ### Object: [Issue](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/github-glossary#issue)
 
-This command displays all information about the repository issue.
+This command displays a list of repository issues that were filtered by special dynamic array. Each list item is accompanied by the issue number, as well as the title of the issue.
 
-**Using:** `issue@info [repos owner] [repos name] [issue number]`
+**Using:** `issue-array [repos owner] [repos name] [page number] [filters]`
 
 **Arguments:**
 
@@ -56,13 +16,13 @@ This command displays all information about the repository issue.
 
 **2.** **Repository name.** This argument contains the full name of the repository, which is why it does not contain spaces or other extraneous characters.
 
-**3.** **Issue number.** This argument contains integer number of issue.
+**3.** **Filters.** This command accepts filters such as: Issue Filter, Issue's Creator, Issue's Mentioned, Issue's Assignee, Issue's Milestone.
 
 ### Object: [Commit](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/github-glossary#commit)
 
-This command displays all information about the repository commit.
+This command displays a list of repository commits that were filtered by special dynamic array. Each list item is accompanied by the commit SHA.
 
-**Using:** `commit@info [repos owner] [repos name] [commit ref]`
+**Using:** `commit-array [repos owner] [repos name] [page number] [filters]`
 
 **Arguments:**
 
@@ -70,38 +30,34 @@ This command displays all information about the repository commit.
 
 **2.** **Repository name.** This argument contains the full name of the repository, which is why it does not contain spaces or other extraneous characters.
 
-**3.** **Commit reference.** This argument contains commit reference (or SHA).
+**3.** **Filters.** This command accepts filters such as: Until Date, Since Date, Commit's Author, Commit's Path, Commit's SHA.
 
 ### Object: [User](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/github-glossary#user)
 
-This command displays all information about the user, a link to him, and also shows his avatar.
+This command finds a users of GitHub that were filtered by special dynamic array. Each list item is a accompanied by the user's login.
 
-**Using:** `user@info [user login]`
-
-**Arguments:**
-
-**1.** **User login.** This argument contains the login of GitHub user, which is why it does not contain spaces or other extraneous characters.
-
-### Object: [Organization](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/github-glossary#organization)
-
-This command displays all information about the organization, a link to it, and also shows its avatar.
-
-**Using:** `org@info [org login]`
+**Using:** `user-find [page number] [filters]`
 
 **Arguments:**
 
-**1.** **Organization login.** This argument contains the login of GitHub organization, which is why it does not contain spaces or other extraneous characters.
+**1.** **Filters.** This command accepts filters such as: Followers (Count) Range, Repositories (Count) Range, Creation Date, Language of Any Repository, Account Type, User's Location, Username, User's Email, User's Fullname.
 
-### Object: [Pull Request](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/github-glossary#pull-request)
+### Object: [Repository](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/github-glossary#repository)
 
-This command displays all information about the repository pull request.
+This command finds a repositories of GitHub that were filtered by special dynamic array. Each list item is a accompanied by the user's login.
 
-**Using:** `pull@request [repos owner] [repos name] [pull request number]`
+**Using:** `repos-find [page number] [filters]`
 
 **Arguments:**
 
-**1.** **Repository owner.** This argument contains the username of the repository owner, which is why it does not contain spaces or other extraneous characters.
+**1.** **Filters.** This command accepts filters such as: Stars (Count) Range, Size (Kilobytes) Range, Forks (Count) Range, Fork Quilifier, Language of Repository, Creation Date, Period of Updates, Repository's Name, Repository's Owner, README and Description boolean.
 
-**2.** **Repository name.** This argument contains the full name of the repository, which is why it does not contain spaces or other extraneous characters.
+### Object: [Code](https://docs.github.com/en?github-docs-dotcom-en%5Bquery%5D=code)
 
-**3.** **Pull Request number.** This argument contains integer number of pull request.
+This command finds a codes of GitHub that were filtered by special dynamic array. Each list item is a accompanied by the user's login.
+
+**Using:** `code-find [page number] [filters]`
+
+**Arguments:**
+
+**1.** **Filters.** This command accepts filters such as: Filename, Path, Repository's Owner, Repository's Name, Language of Code, Include Forks or Not, File Size (bytes).

@@ -30,7 +30,7 @@ This command displays all information about the repository branch.
 
 **3.** **Branch name.** This argument contains name of the repository branch, which is why it does not contain spaces or other extraneous characters.
 
-### Information about the Release
+### Information about the [Release](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/about-releases#about-releases)
 
 This command displays all information about the repository release.
 

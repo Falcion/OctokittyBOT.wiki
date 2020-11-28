@@ -7,7 +7,7 @@
 
 * [Introduction](https://github.com/Falcion/Stagnum/wiki/Commands)
 * [Info Commands](https://github.com/Falcion/Stagnum/wiki/Information-Commands)
-* [Array Commands]((https://github.com/Falcion/Stagnum/wiki/Array-Commands)
+* [Array Commands](https://github.com/Falcion/Stagnum/wiki/Array-Commands)
 * [Search Commands](https://github.com/Falcion/Stagnum/wiki/Search-Commands)
 
 **Filters**

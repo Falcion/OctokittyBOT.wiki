@@ -4,7 +4,7 @@ This group of commands uses one type of arguments: mandatory ones, which are enc
 
 Information commands do not differ in heavy data entry or format. These commands perform the functionality of information requests, which is why they are the simplest ones inside the bot. They look for information about such API objects as: repository, service user, commit, etc.
 
-### Information about the Repository
+### Object: Repository
 
 This command displays detailed information about the specified repository, and displays the avatar of its owner. and also shows a hyperlink to the GitHub service.
 
@@ -16,7 +16,7 @@ This command displays detailed information about the specified repository, and d
 
 **2.** **Repository name.** This argument contains the full name of the repository, which is why it does not contain spaces or other extraneous characters.
 
-### Information about the Branch
+### Object: Branch
 
 This command displays all information about the repository branch.
 
@@ -30,7 +30,7 @@ This command displays all information about the repository branch.
 
 **3.** **Branch name.** This argument contains name of the repository branch, which is why it does not contain spaces or other extraneous characters.
 
-### Information about the [Release](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/about-releases#about-releases)
+### Object: Release
 
 This command displays all information about the repository release.
 
